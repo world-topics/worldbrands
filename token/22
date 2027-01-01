@@ -1,0 +1,15 @@
+{
+  "name": "Question from Nowhere",
+  "description": "Hanging from a clothesline in the quiet backyard of a rock-hewn Nowherian home, a T-shirt displays the iconic Question mark logo in its signature brown and terracotta tones. Above, a vast sky with wispy clouds softens the bright desert light, casting a warm, dusty glow over the sandy ground, rustic wooden fencing, cacti, and rocky cave entrance, creating a quiet, rugged frontier scene.",
+  "external_url": "https://world-topics.github.io/worldbrands",
+  "image": "https://storage.10001mb.com/collection/worldbrands/token/0.png",
+  "attributes": [
+    { "trait_type": "Headquarters", "value": "Cavendell" },
+    { "trait_type": "Category", "value": "Mysteriology" },
+    { "trait_type": "Type", "value": "Enigmas" },
+    { "trait_type": "Foundation", "value": 2026 },
+    { "trait_type": "Object", "value": "Cloth" },
+    { "trait_type": "Weather", "value": "Arid" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1797859682 }
+  ]
+}

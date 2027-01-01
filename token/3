@@ -1,0 +1,15 @@
+{
+  "name": "Fractal from Sweden",
+  "description": "Hanging from a clothesline in the quiet backyard of a traditional Swedish home, a T-shirt displays the iconic Fractal lettermark logo in its signature gray and slate tones. Above, a heavy blanket of overcast clouds softens the afternoon light, casting a cool, muted glow over the snow-covered yard, rustic wooden fencing, and red cabin with snow-laden rooftop, creating a calm, everyday winter domestic scene.",
+  "external_url": "https://world-topics.github.io/worldbrands",
+  "image": "https://storage.10001mb.com/collection/worldbrands/token/3.png",
+  "attributes": [
+    { "trait_type": "Headquarters", "value": "Gothenburg" },
+    { "trait_type": "Category", "value": "Technology" },
+    { "trait_type": "Type", "value": "Hardware" },
+    { "trait_type": "Foundation", "value": 2007 },
+    { "trait_type": "Object", "value": "Cloth" },
+    { "trait_type": "Weather", "value": "Snowy" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1797739293 }
+  ]
+}

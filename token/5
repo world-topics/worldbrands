@@ -1,0 +1,15 @@
+{
+  "name": "Logitech from Switzerland",
+  "description": "Hanging from a clothesline in the quiet backyard of a traditional Swiss home, a T-shirt displays the iconic Logitech lettermark logo in its signature pink and magenta tones. Above, a heavy blanket of dark rain clouds softens the light as steady rain falls, casting a cool, muted glow over the lush green lawn, wooden fencing, and local alpine-style chalet rooftop, creating a damp, everyday domestic scene.",
+  "external_url": "https://world-topics.github.io/worldbrands",
+  "image": "https://storage.10001mb.com/collection/worldbrands/token/5.png",
+  "attributes": [
+    { "trait_type": "Headquarters", "value": "Lausanne" },
+    { "trait_type": "Category", "value": "Technology" },
+    { "trait_type": "Type", "value": "Hardware" },
+    { "trait_type": "Foundation", "value": 1981 },
+    { "trait_type": "Object", "value": "Cloth" },
+    { "trait_type": "Weather", "value": "Rainy" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1797759977 }
+  ]
+}

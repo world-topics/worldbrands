@@ -1,0 +1,15 @@
+{
+  "name": "Noctua from Austria",
+  "description": "Hanging from a clothesline in the quiet backyard of a traditional Austrian home, a T-shirt displays the iconic Noctua owl logo in its signature brown and beige tones. Above, a heavy blanket of overcast clouds softens the afternoon light, casting a cool, muted glow over the lush green lawn, wooden fencing, and local alpine-style rooftop, creating a calm, everyday domestic scene.",
+  "external_url": "https://world-topics.github.io/worldbrands",
+  "image": "https://storage.10001mb.com/collection/worldbrands/token/1.png",
+  "attributes": [
+    { "trait_type": "Headquarters", "value": "Vienna" },
+    { "trait_type": "Category", "value": "Technology" },
+    { "trait_type": "Type", "value": "Hardware" },
+    { "trait_type": "Foundation", "value": 2005 },
+    { "trait_type": "Object", "value": "Cloth" },
+    { "trait_type": "Weather", "value": "Cloudy" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1797654972 }
+  ]
+}

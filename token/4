@@ -1,0 +1,15 @@
+{
+  "name": "Kioxia from Japan",
+  "description": "Hanging from a clothesline in the quiet backyard of a traditional Japanese home, a T-shirt displays the iconic Kioxia wordmark logo in its signature sky blue and cyan tones. Above, a bright blue sky dotted with soft white clouds lets through warm, natural sunlight, casting a vibrant glow over the lush green lawn, wooden and bamboo fencing, and traditional Japanese-style rooftop, creating a calm, everyday domestic scene.",
+  "external_url": "https://world-topics.github.io/worldbrands",
+  "image": "https://storage.10001mb.com/collection/worldbrands/token/4.png",
+  "attributes": [
+    { "trait_type": "Headquarters", "value": "Tokyo" },
+    { "trait_type": "Category", "value": "Technology" },
+    { "trait_type": "Type", "value": "Hardware" },
+    { "trait_type": "Foundation", "value": 2019 },
+    { "trait_type": "Object", "value": "Cloth" },
+    { "trait_type": "Weather", "value": "Sunny" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1797749863 }
+  ]
+}

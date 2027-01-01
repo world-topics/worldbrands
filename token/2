@@ -1,0 +1,15 @@
+{
+  "name": "Positivo from Brazil",
+  "description": "Hanging from a clothesline in the quiet backyard of a traditional Brazilian home, a T-shirt displays the iconic Positivo thumbs-up logo in its signature purple and yellow tones. Above, a bright blue sky with scattered soft clouds lets warm sunlight pour down, casting a vibrant, natural glow over the patchy green and dirt yard, weathered stucco wall, and terracotta-tiled rooftop, creating a calm, everyday domestic scene.",
+  "external_url": "https://world-topics.github.io/worldbrands",
+  "image": "https://storage.10001mb.com/collection/worldbrands/token/2.png",
+  "attributes": [
+    { "trait_type": "Headquarters", "value": "Curitiba" },
+    { "trait_type": "Category", "value": "Technology" },
+    { "trait_type": "Type", "value": "Hardware" },
+    { "trait_type": "Foundation", "value": 1989 },
+    { "trait_type": "Object", "value": "Cloth" },
+    { "trait_type": "Weather", "value": "Sunny" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1797690681 }
+  ]
+}
